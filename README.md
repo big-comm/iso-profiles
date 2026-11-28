@@ -40,7 +40,7 @@ shared/
 └── grub-i18n/               po/ + LINGUAS + update-translations.sh
 
 bigcommunity/
-└── kde/  gnome/  xfce/  cinnamon/  cosmic/  deepin/  hyprland/  core/
+└── gnome/  xfce/  cinnamon/
     ├── Packages-Desktop     the ONLY package file the edition owns
     ├── profile.conf         hostname, live user, custom_boot_args
     ├── Desktop-remove       (optional) removals from the desktop list
@@ -68,14 +68,14 @@ Push and build an ISO — there is no bot and no intermediate step.
 
 ## Three things that surprise people
 
-**Editing inside one edition may edit them all.** `bigcommunity/kde/Packages-Root`
+**Editing inside one edition may edit them all.** `bigcommunity/gnome/Packages-Root`
 is a symlink to `shared/Packages-Root`. An editor that follows the link writes to
 the shared file; one that replaces the file breaks the link and that edition
 starts drifting from the others silently. Check with `ls -l` first.
 
 **Every edition's `profile.conf` is a real file.** `shared/profile.conf` is the
 reference template, not the source: editions override `hostname`, `username`,
-`password` and `custom_boot_args` (KDE, for instance, boots with `wayland`).
+`password` and `custom_boot_args` (GNOME, for instance, boots with `wayland`).
 Editing only `shared/profile.conf` changes no ISO.
 
 **`core` swaps the files around.** Its `Packages-Desktop` holds a single line
