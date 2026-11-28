@@ -114,12 +114,6 @@ bigblocks
 gnome-mahjongg
 gnome-mines
 
-# Input Devices
-#xf86-input-elographics
-xf86-input-evdev
-xf86-input-synaptics
-xf86-input-vmmouse
-
 # Multilib
 >multilib lib32-libva-intel-driver
 >multilib lib32-mesa
@@ -168,7 +162,6 @@ sane-airscan
 >extra python-pillow
 >extra python-pip
 >extra python-pyqt5
-appmenu-gtk-module
 dmidecode
 htop
 inxi
@@ -258,16 +251,7 @@ manjaro-settings-samba
 wayland-protocols
 wayland-utils
 
-# Xorg
-numlockx
-xorg-mkfontscale
-xorg-server
-xorg-twm
-xorg-xinit
-xorg-xkill
-
 # Miscellaneous
-gdk-pixbuf-xlib
 libdnet
 libmspack
 uriparser
