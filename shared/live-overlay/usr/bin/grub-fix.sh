@@ -27,21 +27,8 @@ while [ "$(grep -o '[^[:space:]]*quiet[^[:space:]]*' $* | sed 's/\"//' | wc -w)"
     sed -i 's/ quiet//' $*
 done
 
-#Change default desktop in sddm to use in livecd
-if grep -q wayland /proc/cmdline; then
-    echo "[Last]
-    Session=/usr/share/wayland-sessions/plasmawayland.desktop" > $(echo "$*" | sed 's|etc/default/grub|var/lib/sddm/state.conf|g')
-else
-    echo "[Last]
-    Session=/usr/share/xsessions/plasma.desktop" > $(echo "$*" | sed 's|etc/default/grub|var/lib/sddm/state.conf|g')
-fi
-
-# sed -i "s|Session=plasma.desktop|Session=plasma-biglinux-x11.desktop|g" $(echo "$*" | sed 's|etc/default/grub|etc/sddm.conf|g')
-
 # use compress-force=zstd:5 in / and not number in all other
 sed -i -e '/\s\/\s/ s/zstd:9/zstd:5/' -e '/\s\/\s/! s/zstd:9/zstd/' $(echo "$*" | sed 's|etc/default/grub|/etc/fstab|g')
-
-# Save default KDE configuration
 
 cp -f "/etc/big_desktop_changed" $(echo "$*" | sed 's|etc/default/grub|/etc/big_desktop_changed|g')
 
