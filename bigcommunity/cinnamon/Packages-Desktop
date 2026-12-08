@@ -236,7 +236,7 @@ gvfs-nfs
 gvfs-onedrive
 gvfs-smb
 gvfs-wsdd
-manjaro-settings-samba
+biglinux-settings-samba
 
 # Wayland
 wayland-protocols
