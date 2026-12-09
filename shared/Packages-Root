@@ -127,8 +127,8 @@ biglinux-metapackage
 
 ## Boot
 grub-theme-community
-timeshift
-grub-btrfs-timeshift
+big-recovery
+big-grub-config
 grub-btrfs
 big-first-boot
 plymouth-theme-community

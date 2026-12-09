@@ -244,7 +244,7 @@ usbtinyisp-udev
 # Virtual Filesystem
 grilo-plugins
 gvfs-googledrive # gvfs with all backends plus Google Drive
-manjaro-settings-samba
+biglinux-settings-samba
 
 # Wayland
 wayland-protocols
