@@ -4,8 +4,7 @@ grub-theme-live-manjaro
 manjaro-live-systemd
 mkinitcpio-nfs-utils
 nbd
-timeshift
-biglinux-livecd>=26.10.19-0000
+biglinux-livecd>=26.12.16-0806
 biglinux-grub-restore
 memtest86+
 memtest86+-efi
