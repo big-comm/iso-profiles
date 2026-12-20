@@ -6,7 +6,6 @@ comm-xfce-datetime
 exo
 garcon
 gedit
-gedit-plugins
 gnome-calculator
 gnome-disk-utility
 gnome-online-accounts-gtk
@@ -193,7 +192,6 @@ python-pysmbc
 unarchiver
 xdg-desktop-portal-gtk
 xdg-user-dirs-gtk
-zensu
 
 # System Utilities
 >extra fwupd
@@ -235,28 +233,20 @@ orca
 speech-dispatcher
 
 # Udev Rules
-adafruit-boards-udev
 allow-input-accelerometer-udev
 apple-superdrive-udev
-avrisp-udev
 bitbox-udev
 btchip-udev
-crazyflie-udev
-crazyradio-udev
 duckypad-udev
 game-devices-udev
-keepkey-udev
-mooltipass-udev
 nintendo-udev
 numworks-udev
 nx-udev
 onlykey-udev
 openrgb
 signal-hound-udev
-trezor-udev
+big-udev-rules
 usb-dirty-pages-udev
-usbasp-udev
-usbtinyisp-udev
 
 # Virtual Filesystem
 grilo-plugins
