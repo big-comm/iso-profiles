@@ -189,8 +189,9 @@ def test_drivers_come_from_big_driver_manager_cli_not_mhwd() -> None:
             for line in _package_lines(package_list)
             if line.startswith("biglinux-livecd")
         ]
-        # The installer profile that runs big-driver-manager-cli, not mhwdcfg
-        assert requirements == ["biglinux-livecd>=26.10.19-0000"], package_list
+        # The installer that runs big-driver-manager-cli, not mhwdcfg, and whose
+        # Maintenance page opens big-btrfs-snapshot-gtk, not timeshift
+        assert requirements == ["biglinux-livecd>=26.12.16-0806"], package_list
 
 
 def test_offline_repository_drops_xorg_era_drivers() -> None:
