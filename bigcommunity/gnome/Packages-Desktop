@@ -110,6 +110,7 @@ aisleriot
 bigblocks
 gnome-mahjongg
 gnome-mines
+pulse-game
 
 # Multilib
 >multilib lib32-libva-intel-driver
